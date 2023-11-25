@@ -17,7 +17,7 @@ BIOS:
 gpart bootcode -b /mnt/boot/pmbr -p /mnt/boot/gptzfsboot -i 1 $PROVIDER
 ```
 
-EFI:
+UEFI:
 
 ```
 cp /mnt/boot/loader.efi /boot/efi/EFI/Boot/BootX64.efi # or BootAA64.efi
