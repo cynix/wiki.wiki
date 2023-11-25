@@ -11,7 +11,7 @@ freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
 
 # Update bootloader
 
-GPT:
+GPT/BIOS:
 
 ```
 gpart bootcode -b /mnt/boot/pmbr -p /mnt/boot/gptzfsboot -i 1 $PROVIDER
