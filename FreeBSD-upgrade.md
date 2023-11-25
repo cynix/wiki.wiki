@@ -1,7 +1,6 @@
 # Upgrade system
 
 ```shell
-export VERSION=14.0
 bectl create $VERSION
 bectl mount $VERSION /mnt
 freebsd-update -b /mnt -d /mnt/var/db/freebsd-update -r "$VERSION"-RELEASE upgrade
