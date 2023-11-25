@@ -23,3 +23,10 @@ EFI:
 ```
 cp /mnt/boot/loader.efi /boot/efi/EFI/Boot/BootX64.efi # or BootAA64.efi
 ```
+
+# Activate boot environment
+
+```
+bectl umount $VERSION
+bectl activate $VERSION
+```
