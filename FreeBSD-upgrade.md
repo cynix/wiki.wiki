@@ -41,6 +41,7 @@ UEFI:
 
 ```
 cp /mnt/boot/loader.efi /boot/efi/EFI/Boot/BootX64.efi # or BootAA64.efi
+cp /mnt/boot/loader.help.efi /boot/efi/EFI/Boot/loader.help.efi
 ```
 
 # Activate boot environment
