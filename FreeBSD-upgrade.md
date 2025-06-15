@@ -1,7 +1,9 @@
 # Create boot environment
 
+```shell
 bectl create $VERSION
 bectl mount $VERSION /mnt
+```
 
 # Upgrade system
 
