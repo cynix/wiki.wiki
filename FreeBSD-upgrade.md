@@ -1,12 +1,23 @@
-# Upgrade system
+# Create boot environment
 
-```shell
 bectl create $VERSION
 bectl mount $VERSION /mnt
+
+# Upgrade system
+
+## freebsd-update
+
+```shell
 freebsd-update -b /mnt -d /mnt/var/db/freebsd-update -r "$VERSION"-RELEASE upgrade
 freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
 freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
 freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
+```
+
+## pkgbase
+
+```shell
+pkg --rootdir /mnt upgrade
 ```
 
 # Update bootloader
