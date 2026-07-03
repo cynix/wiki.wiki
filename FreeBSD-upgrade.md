@@ -1,7 +1,7 @@
 # Ensure packages are up to date
 
 ```shell
-pkg upgrade -r FreeBSD
+pkg upgrade -r FreeBSD-ports
 ```
 
 # Create boot environment
@@ -14,20 +14,7 @@ mount -t nullfs /var/cache/pkg /mnt/var/cache/pkg
 
 # Upgrade system
 
-## freebsd-update
-
-```shell
-freebsd-update -b /mnt -d /mnt/var/db/freebsd-update -r "$VERSION"-RELEASE upgrade
-freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
-freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
-freebsd-update -b /mnt -d /mnt/var/db/freebsd-update install
-```
-
-## pkgbase
-
-```shell
-pkg --rootdir /mnt upgrade
-```
+https://www.freebsd.org/releases/15.1R/upgrading/
 
 # Update bootloader
 
