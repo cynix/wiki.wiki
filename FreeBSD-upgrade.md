@@ -22,6 +22,16 @@ https://www.freebsd.org/releases/15.1R/upgrading/
 
 # Update bootloader
 
+## Automatic
+
+```shell
+pkg install loaders-update
+```
+
+https://github.com/emrion/uploaders/
+
+## Manual
+
 BIOS:
 
 ```
