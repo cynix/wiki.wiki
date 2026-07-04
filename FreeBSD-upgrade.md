@@ -14,6 +14,10 @@ mount -t nullfs /var/cache/pkg /mnt/var/cache/pkg
 
 # Upgrade system
 
+```shell
+pkg -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1501000 --rootdir /mnt upgrade -r FreeBSD-base
+```
+
 https://www.freebsd.org/releases/15.1R/upgrading/
 
 # Update bootloader
