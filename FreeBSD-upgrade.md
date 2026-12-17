@@ -13,13 +13,15 @@ mount -t nullfs -o ro /usr/local /mnt/usr/local
 mount -t nullfs /var/cache /mnt/var/cache
 ```
 
-# Verify pkg config
+# Upgrade system
+
+Optionally verify pkg config:
 
 ```shell
 pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt -vv
 ```
 
-# Upgrade system
+Upgrade base:
 
 ```shell
 pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt upgrade -r FreeBSD-base
