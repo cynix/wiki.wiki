@@ -15,7 +15,17 @@ pkg install loaders-update
 ```shell
 bectl create $VERSION
 bectl mount $VERSION /mnt
+```
+
+If you have custom pkg repo configs:
+
+```shell
 mount -t nullfs -o ro /usr/local /mnt/usr/local
+```
+
+Share pkg cache with host:
+
+```shell
 mount -t nullfs /var/cache/pkg /mnt/var/cache/pkg
 ```
 
@@ -45,9 +55,15 @@ https://www.freebsd.org/releases/15.2R/upgrading/
 
 ## Automatic
 
+Avoid clobbering /mnt:
+
 ```shell
 mkdir /tmp/esp
-loaders-update show-me -s /mnt/boot -m /tmp/esp
+```
+
+Update bootloader (with confirmation):
+
+```shell
 loaders-update shoot-me -s /mnt/boot -m /tmp/esp
 ```
 
