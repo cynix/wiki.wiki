@@ -70,8 +70,7 @@ cp /mnt/boot/loader.efi /boot/efi/EFI/Boot/BootX64.efi # or BootAA64.efi
 # Activate boot environment
 
 ```
-umount /mnt/var/cache/pkg
-umount /mnt/usr/local
+umount /mnt/usr/local /mnt/var/cache/pkg
 bectl umount $VERSION
 bectl activate $VERSION
 reboot
