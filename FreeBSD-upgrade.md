@@ -16,7 +16,7 @@ pkg install loaders-update
 bectl create $VERSION
 bectl mount $VERSION /mnt
 mount -t nullfs -o ro /usr/local /mnt/usr/local
-mount -t nullfs /var/cache /mnt/var/cache
+mount -t nullfs /var/cache/pkg /mnt/var/cache/pkg
 ```
 
 # Upgrade system
@@ -70,7 +70,7 @@ cp /mnt/boot/loader.efi /boot/efi/EFI/Boot/BootX64.efi # or BootAA64.efi
 # Activate boot environment
 
 ```
-umount /mnt/var/cache
+umount /mnt/var/cache/pkg
 umount /mnt/usr/local
 bectl umount $VERSION
 bectl activate $VERSION
