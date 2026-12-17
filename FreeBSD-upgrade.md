@@ -10,6 +10,7 @@ pkg upgrade -r FreeBSD-ports
 bectl create $VERSION
 bectl mount $VERSION /mnt
 mount -t nullfs -o ro /usr/local /mnt/usr/local
+mount -t nullfs /var/cache /mnt/var/cache
 ```
 
 # Verify pkg config
@@ -24,7 +25,7 @@ pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt -vv
 pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt upgrade -r FreeBSD-base
 ```
 
-https://www.freebsd.org/releases/15.1R/upgrading/
+https://www.freebsd.org/releases/15.2R/upgrading/
 
 # Update bootloader
 
