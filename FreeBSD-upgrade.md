@@ -12,6 +12,12 @@ bectl mount $VERSION /mnt
 mount -t nullfs -o ro /usr/local /mnt/usr/local
 ```
 
+# Verify pkg config
+
+```shell
+pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt -vv
+```
+
 # Upgrade system
 
 ```shell
