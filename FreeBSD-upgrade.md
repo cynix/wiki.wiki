@@ -25,6 +25,12 @@ pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt -vv
 pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt upgrade -r FreeBSD-base
 ```
 
+Optionally check package integrity:
+
+```shell
+pkg-static --chroot /mnt check -ands
+```
+
 https://www.freebsd.org/releases/15.2R/upgrading/
 
 # Update bootloader
