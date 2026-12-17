@@ -4,6 +4,12 @@
 pkg upgrade -r FreeBSD-ports
 ```
 
+Install loaders-update if not already installed:
+
+```shell
+pkg install loaders-update
+```
+
 # Create boot environment
 
 ```shell
@@ -40,7 +46,9 @@ https://www.freebsd.org/releases/15.2R/upgrading/
 ## Automatic
 
 ```shell
-pkg install loaders-update
+mkdir /tmp/esp
+loaders-update show-me -s /mnt/boot -m /tmp/esp
+loaders-update shoot-me -s /mnt/boot -m /tmp/esp
 ```
 
 https://github.com/emrion/uploaders/
