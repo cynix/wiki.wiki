@@ -9,13 +9,13 @@ pkg upgrade -r FreeBSD-ports
 ```shell
 bectl create $VERSION
 bectl mount $VERSION /mnt
-mount -t nullfs /var/cache/pkg /mnt/var/cache/pkg
+mount -t nullfs -o ro /usr/local /mnt/usr/local
 ```
 
 # Upgrade system
 
 ```shell
-pkg -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1501000 --rootdir /mnt upgrade -r FreeBSD-base
+pkg-static -o ABI=FreeBSD:15:$(uname -p) -o OSVERSION=1502000 --chroot /mnt upgrade -r FreeBSD-base
 ```
 
 https://www.freebsd.org/releases/15.1R/upgrading/
