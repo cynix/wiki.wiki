@@ -85,8 +85,11 @@ cp /mnt/boot/loader.efi /boot/efi/EFI/Boot/BootX64.efi # or BootAA64.efi
 
 # Activate boot environment
 
-```
+```shell
 umount /mnt/usr/local /mnt/var/cache/pkg
+```
+
+```shell
 bectl umount $VERSION
 bectl activate $VERSION
 shutdown -r now
